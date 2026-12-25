@@ -34,7 +34,7 @@ quanttide/                       # 根仓：量潮第二大脑（四轴体系）
 
 | profile | 说明 |
 |:--|:--|
-| [default/](default/README.md) | 本机 default profile 的脱敏快照——通用基线，不对应具体仓库 |
+| [default/](default/README.md) | 本机 default profile 的通用基线，不对应具体仓库 |
 
 ## 许可
 
