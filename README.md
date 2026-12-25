@@ -4,13 +4,31 @@
 
 ## 概述
 
-待补充
+本仓存放 Hermes 的 profile 分发件（worker lane）。一个目录对应一个 Hermes profile，可安装到本机：
+
+```bash
+hermes profile install ./<目录>
+```
+
+每个分发件含四件套：`distribution.yaml`、`config.yaml`、`SOUL.md`、`README.md`。
 
 ## 结构
 
-| 路径 | 说明 |
-|:--|:--|
-| `qtfounder/` | 量潮创始人平台 worker 的 profile 分发（见 [qtfounder](qtfounder/README.md)） |
+profile 的层级与仓库结构一致，自上而下：
+
+```
+quanttide/                       # 根仓：量潮第二大脑（四轴体系）
+└── defaults/
+    └── quanttide-founder/       # 主体轴：量潮创始人第二大脑伞仓
+        └── apps/
+            └── qtfounder/       # 下级平台：量潮创始人平台
+```
+
+| profile | 对应仓库 | 仓库路径 | 层级 |
+|:--|:--|:--|:--|
+| [quanttide/](quanttide/README.md) | `quanttide` | 第二大脑根仓 | 根 |
+| [quanttide-founder/](quanttide-founder/README.md) | `quanttide-founder` | 根仓 `defaults/quanttide-founder` | 主体轴伞仓 |
+| [qtfounder/](qtfounder/README.md) | `qtfounder` | 伞仓 `apps/qtfounder` | 下级平台 |
 
 ## 许可
 
