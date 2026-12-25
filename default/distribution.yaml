@@ -1,0 +1,17 @@
+name: default
+version: 0.1.0
+description: "本机 default profile 的脱敏快照：主力通用 worker 的身份、运行时配置与记忆，作为新 profile 的基线参考。"
+hermes_requires: ">=0.22.0"
+author: "量潮科技"
+license: "CC-BY-4.0"
+
+env_requires:
+  - name: WYLON_API_KEY
+    description: "wylon 主模型 provider 的 API key"
+    required: true
+  - name: GROQ_API_KEY
+    description: "Groq STT 的 API key"
+    required: false
+  - name: VOLCENGINE_API_KEY
+    description: "volcengine 自定义 provider 的 API key（config 内已脱敏为占位符）"
+    required: false

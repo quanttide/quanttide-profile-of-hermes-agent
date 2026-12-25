@@ -30,6 +30,12 @@ quanttide/                       # 根仓：量潮第二大脑（四轴体系）
 | [quanttide-founder/](quanttide-founder/README.md) | `quanttide-founder` | 根仓 `defaults/quanttide-founder` | 主体轴伞仓 |
 | [qtfounder/](qtfounder/README.md) | `qtfounder` | 伞仓 `apps/qtfounder` | 下级平台 |
 
+另有一个不挂仓库层级的：
+
+| profile | 说明 |
+|:--|:--|
+| [default/](default/README.md) | 本机 default profile 的脱敏快照——通用基线，不对应具体仓库 |
+
 ## 许可
 
 [CC BY 4.0](LICENSE)

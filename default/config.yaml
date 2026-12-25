@@ -1,0 +1,168 @@
+_config_version: 52
+agent:
+  max_turns: 150
+  reasoning_effort: high
+approvals:
+  destructive_slash_confirm: false
+browser:
+  use_real_profile: true
+command_allowlist:
+  - script execution via heredoc
+  - git force push (rewrites remote history)
+custom_providers:
+  - api_key: <VOLCENGINE_API_KEY>
+    base_url: https://ark.cn-beijing.volces.com/api/coding/v3
+    model: deepseek-v4-1-flash-economy-261214
+    models:
+      deepseek-v4-1-flash-economy-261214:
+        context_length: 1048576
+        max_tokens: 393216
+    name: volcengine-coding-plan
+  - api_key: <VOLCENGINE_API_KEY>
+    base_url: https://ark.cn-beijing.volces.com/api/plan/v3
+    model: ark-code-latest
+    models:
+      ark-code-latest: {}
+      deepseek-latest:
+        context_length: 1048576
+        max_tokens: 393216
+      deepseek-v4-flash:
+        context_length: 1048576
+        max_tokens: 393216
+      deepseek-v4-pro:
+        context_length: 1048576
+        max_tokens: 393216
+      deepseek-v4.1-flash-1214:
+        context_length: 1048576
+        max_tokens: 393216
+      deepseek-v4.1-flash-economy:
+        context_length: 1048576
+        max_tokens: 393216
+      doubao-seed-2.0-mini:
+        context_length: 262144
+        max_tokens: 131072
+      doubao-seed-2.1-lite:
+        context_length: 1048576
+        max_tokens: 262144
+      doubao-seed-2.1-pro:
+        context_length: 1048576
+        max_tokens: 262144
+      doubao-seed-evolving:
+        context_length: 1048576
+        max_tokens: 262144
+      glm-5.3:
+        context_length: 1048576
+        max_tokens: 131072
+      glm-5.3-flash:
+        context_length: 1048576
+        max_tokens: 131072
+      glm-5.4:
+        context_length: 1048576
+        max_tokens: 131072
+      glm-latest:
+        context_length: 1048576
+        max_tokens: 131072
+      kimi-k2.7-code:
+        context_length: 1048576
+        max_tokens: 1048576
+      kimi-k2.8-preview:
+        context_length: 1048576
+        max_tokens: 131072
+      kimi-k3.1-pro:
+        context_length: 1048576
+        max_tokens: 1048576
+      kimi-latest:
+        context_length: 1048576
+        max_tokens: 1048576
+      minimax-m4:
+        context_length: 1048576
+        max_tokens: 262144
+      deepseek-v4-1-flash-261214:
+        context_length: 1048576
+        max_tokens: 393216
+      deepseek-v4.1-flash-261214:
+        context_length: 1048576
+        max_tokens: 393216
+    name: volcengine-agent-plan
+  - name: volcengine-platform
+    api_key: <VOLCENGINE_API_KEY>
+    base_url: https://ark.cn-beijing.volces.com/api/v3
+    model: deepseek-v4-1-flash-economy-261214
+    models:
+      deepseek-v4-1-flash-261214:
+        context_length: 1048576
+        max_tokens: 393216
+      deepseek-v4-1-flash-economy-261214:
+        context_length: 1048576
+        max_tokens: 393216
+display:
+  tool_progress: all
+gateway:
+  multiplex_profiles: true
+model:
+  default: deepseek-ai/DeepSeek-V4.1-Flash
+  provider: wylon
+  base_url: https://api.wylon.cn/v1
+  context_length: 1048576
+onboarding:
+  seen:
+    busy_input_prompt: true
+    tool_progress_prompt: true
+platforms:
+  yuanbao:
+    enabled: false
+plugins:
+  disabled:
+    - qtprofile-context
+  enabled:
+    - herdr-agent-state
+    - qtfounder-report
+session_reset:
+  mode: none
+stt:
+  enabled: true
+  groq:
+    language: zh
+  language: zh
+  local:
+    logprob_threshold: "-2.0"
+    model: base
+    no_speech_prob_threshold: 0.9
+    vad: false
+  provider: groq
+telemetry:
+  shared_metrics:
+    enabled: false
+    offer_version: 2
+    send: false
+voice:
+  beep_enabled: true
+  record_key: ctrl+b
+  silence_duration: 2
+  silence_threshold: 80
+wake_word:
+  enabled: true
+fallback_providers:
+  - provider: volcengine-platform
+    model: deepseek-v4-1-flash-economy-261214
+    base_url: https://ark.cn-beijing.volces.com/api/v3
+mcp_servers:
+  context-mode:
+    command: <NODE_BIN>
+    args:
+      - <CONTEXT_MODE_CLI>
+    enabled: true
+skills:
+  external_dirs:
+    - ~/.agents/skills
+providers:
+  wylon:
+    name: wylon
+    api: https://api.wylon.cn/v1
+    key_env: WYLON_API_KEY
+    discover_models: true
+    default_model: deepseek-ai/DeepSeek-V4.1-Flash
+delegation:
+  provider: wylon
+  model: deepseek-ai/DeepSeek-V4.1-Flash
+  base_url: https://api.wylon.cn/v1
