@@ -13,7 +13,6 @@
 | `distribution.yaml` | profile 分发清单：名称、版本、密钥要求 |
 | `config.yaml` | 脱敏后的运行时配置 |
 | `SOUL.md` | 脱敏后的身份与回答纪律 |
-
 | `README.md` | 本文件 |
 
 ## 脱敏对照
@@ -23,7 +22,6 @@
 | 三处 `api_key` 明文（volcengine custom providers） | `<VOLCENGINE_API_KEY>` |
 | 绝对路径（node 可执行文件） | `<NODE_BIN>` |
 | 绝对路径（context-mode 入口脚本） | `<CONTEXT_MODE_CLI>` |
-| 私有大脑仓名 | `<PRIVATE_BRAIN>` |
 
 ## 用法
 

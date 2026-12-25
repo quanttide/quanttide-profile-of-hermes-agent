@@ -112,11 +112,8 @@ platforms:
   yuanbao:
     enabled: false
 plugins:
-  disabled:
-    - qtprofile-context
   enabled:
     - herdr-agent-state
-    - qtfounder-report
 session_reset:
   mode: none
 stt:
